@@ -5,6 +5,8 @@
 		provider-name="Vita3K Team">
 	<requires>
 		<import addon="game.libretro" version="1.0.0"/>
+		<import addon="game.controller.psvita" version="1.0.0"/>
+		<import addon="game.controller.ps4.dualshock4" version="1.0.0"/>
 	</requires>
 	<extension point="kodi.gameclient"
 			library_@PLATFORM@="@LIBRARY_FILENAME@">
